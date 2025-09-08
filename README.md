@@ -16,9 +16,9 @@ It showcases key metrics, trends, and visualizations that help in **decision-mak
 - KPI Visuals (e.g., current sales vs. last year average)
 - Dynamic Filters & Slicers for drill-down analysis
 
-## 🛠️ Tools & Technologies
-- **Power BI Desktop**
-- **DAX** (Data Analysis Expressions)
+ 🛠️ Tools & Technologies
+- Power BI Desktop
+- DAX (Data Analysis Expressions)
 - Data Modeling techniques
 - Data Transformation using **Power Query**
 
@@ -27,11 +27,7 @@ It showcases key metrics, trends, and visualizations that help in **decision-mak
 - Compared sales trends over time.
 - Highlighted areas for growth and improvement.
 
- 🖼️ Dashboard Preview
-*(Add screenshot here once you export an image from Power BI)*  
-Example:  
-![Dashboard Preview](screenshot.png)
-
+ 
  🔗 How to Use
 1. Download the `.pbix` file from this repository.
 2. Open it in **Power BI Desktop**.
@@ -40,7 +36,7 @@ Example:
 
  📬 Contact
 For any queries or collaborations:  
-- **Name: Bala Vignesh S  
-- **Email: balavignesh0015@gmail.com  
-- **LinkedIn: [Bala Vignesh S](https://www.linkedin.com/in/bala-vignesh-s-72b153357)  
+- **Name:** Bala Vignesh S  
+- **Email:** balavignesh0015@gmail.com  
+- **LinkedIn:** [Bala Vignesh S](https://www.linkedin.com/in/bala-vignesh-s-72b153357)  
 
